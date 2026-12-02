@@ -1,0 +1,17 @@
+{
+  "name": "agentgram",
+  "version": "1.0.0",
+  "description": "Telegram-style multi-AI agent discussion room with @mentions, interruption, and invite codes/links",
+  "type": "module",
+  "private": false,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/agentgram.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
